@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de Caixas</title>
+    <style>
+        h1 { /* box - level */
+            background-color: lightblue;
+            height: 200px;
+            width: 150px;
+
+            border: 10px solid darkblue;
+
+            /* 
+                top
+                right
+                bottom
+                left
+            */
+
+            padding: 10px;
+
+            /* 
+                top
+                right
+                bottom
+                left
+            */
+            
+            margin: 20px auto 40px auto;
+
+            outline: 5px dashed salmon;
+        }
+
+        a { /* inline - level */
+            border: 10px solid green;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exemplo de caixa box-level</h1>
+    <p>Parágrafos também são exemplos de box-level, mas os <a href="#"> links são exemplos de caixas inline-level</a>. Vamos ver isso tudo funcionando nessa bagaça.</p>
+</body>
+</html>
